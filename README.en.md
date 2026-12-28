@@ -1,8 +1,14 @@
 # Douyin AI Demand Radar
 
-[简体中文](README.md) · **English**
+[简体中文](README.md) · **English** · [Project details](https://a279679426.github.io/en/douyin-ai-demand-radar.html) · [Read the guide](https://a279679426.github.io/en/guide-douyin-ai-demand-radar.html)
+
+## How can I trace an AI product idea back to comments on Douyin?
 
 Explore AI use cases found in Douyin videos and comments. Open a demand card to trace the observation back to its source and see what still needs verification.
+
+Find one specific request, check its wording and record what the person already tried. Look for an independent second case before generalizing.
+
+Next.js loaded 115 scan records. The 133 clips mentioned in a separate case are creator-reported, with no purchase data.
 
 ![Scan counts, demand cards and evidence panel](docs/preview.png)
 
