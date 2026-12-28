@@ -1,17 +1,26 @@
-# douyin-ai-demand-radar
+# Douyin AI Demand Radar
 
-English · [简体中文](README.md)
+[简体中文](README.md) · **English**
 
-**Discover recurring AI use cases and product needs in Douyin content.**
+Explore AI use cases found in Douyin videos and comments. Open a demand card to trace the observation back to its source and see what still needs verification.
 
-Review the dashboard and its sample data, then inspect how observations are transformed into research signals.
+![Scan counts, demand cards and evidence panel](docs/preview.png)
 
-## Getting started
+## Quick start
 
-Use the setup documented for the dashboard. The available data and collection scope depend on the configured environment.
+Preview the scan snapshot directly with Node.js 24 and Next.js. The vinext launcher depends on hosting files absent from this checkout.
 
-See the [project setup and source notes](README.md) for its configuration and runtime details.
+```sh
+npm ci
+npx next dev --webpack --hostname 127.0.0.1
+```
 
-## Project entry point
+Open the printed URL. The dashboard shows 115 scanned records. Select a demand card and check the timestamp, verbatim flag and interpretation.
 
-[package.json](package.json)
+## Usage notes
+
+The snapshot covers a scan on September 9, 2026. Public interactions cannot establish completion rates, private messages or sales. Those require creator-authorized data.
+
+## Files and resources
+
+[app/page.tsx](app/page.tsx) · [app/data.ts](app/data.ts) · [app/scan-data.ts](app/scan-data.ts) · [generate-scan-data.mjs](generate-scan-data.mjs)
